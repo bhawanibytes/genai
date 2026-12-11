@@ -1,0 +1,32 @@
+Results for the Query: Vegetarian Dishes
+
+    Item: Greek Salad
+    Score: 0.5085151
+    Description: Romaine lettuce tomatoes cucumbers kalamata olives feta cheese red onion with lemon oregano dressing
+    Price: $10.50
+    ---
+
+    Item: Shrimp Tacos
+    Score: 0.5028085
+    Description: Three soft tacos with grilled shrimp cabbage slaw chipotle aioli and fresh lime
+    Price: $13.00
+    ---
+
+    Item: Oyster Po Boy
+    Score: 0.4853553
+    Description: Fried oysters with lettuce tomato pickles and remoulade on french bread
+    Price: $15.50
+    ---
+
+    Item: Stuffed Bell Peppers
+    Score: 0.48238593
+    Description: Roasted bell peppers filled with rice vegetables herbs and melted cheese
+    Price: $13.75
+    ---
+
+    Item: Grilled Salmon Fillet
+    Score: 0.47120345
+    Description: Wild-caught Atlantic salmon grilled with lemon butter and fresh herbs served with seasonal vegetables
+    Price: $24.50
+    ---
+Results ends here for the query: Vegetarian Dishes
