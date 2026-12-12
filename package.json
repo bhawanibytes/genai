@@ -3,13 +3,26 @@
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
+  "type": "module",
+  "license": "ISC",
+  "author": "@BhawaniBytes",
+  "keywords": [],
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
     "dev": ""
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
+  "dependencies": {
+    "@google/genai": "^3.9.0",
+    "@qdrant/js-client-rest": "^1.20.0",
+    "dotenv": "^18.0.10",
+    "openai": "^7.72.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  },
   "devEngines": {
     "packageManager": {
       "name": "pnpm",
@@ -17,16 +30,5 @@
       "onFail": "download"
     }
   },
-  "packageManager": "pnpm@12.29.0",
-  "type": "module",
-  "devDependencies": {
-    "@types/node": "^26.6.11",
-    "tsx": "^4.23.15",
-    "typescript": "^7.0.2"
-  },
-  "dependencies": {
-    "@qdrant/js-client-rest": "^1.20.0",
-    "dotenv": "^18.0.10",
-    "zod": "^4.6.7"
-  }
+  "packageManager": "pnpm@12.29.0"
 }

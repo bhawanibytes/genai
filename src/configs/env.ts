@@ -1,9 +1,11 @@
 import z from "zod";
-import "dotenv/config"
+import "dotenv/config";
 
 const envSchema = z.object({
-  QDRANT_KEY: z.string(),
+  QDRANT_API_KEY: z.string(),
   QDRANT_ENDPOINT: z.string(),
+  OPENAI_API_KEY: z.string(),
+  GEMINI_API_KEY: z.string(),
 });
 
 const result = envSchema.safeParse(process.env);
