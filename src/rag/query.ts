@@ -18,7 +18,7 @@ const retrieveVectorChunks = async (query: string) => {
 
 const [vectorChunks, bm25Chunks] = await Promise.all([
   retrieveVectorChunks(query),
-  retrieveBM25(files.SURAJ, query),
+  retrieveBM25(files.ESG, query),
 ]);
 
 const relevantChunks = rrf([vectorChunks, bm25Chunks], 3);
@@ -27,4 +27,4 @@ const context = buildContext(relevantChunks);
 
 const res = await generateResponse(context, query);
 
-console.log(res?.parts![0]?.text);
+console.log(res?.parts?.[0]?.text);

@@ -15,5 +15,5 @@ export async function generateResponse(context: string, query: string) {
     contents: `SYSTEM_PROPMT: ${SYSTEM_PROPMT}\n\n Context: ${context} \n\n User Query: ${query} `,
   });
 
-  return result.candidates![0]?.content;
+  return result.candidates?.[0]?.content;
 }
