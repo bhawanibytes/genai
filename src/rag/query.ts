@@ -3,9 +3,10 @@ import { retrieveChunks } from "./retrieveChunks.js";
 import { buildContext } from "./buildContext.js";
 import { generateResponse } from "./generateResponse.js";
 import { retrieveBM25 } from "./retrieveBM25.js";
-import { filePaths } from "../configs/constant.js";
+import { files } from "../configs/constant.js";
+import { rrf } from "./rrf.js";
 
-const query = "महाराजा सूरजमल";
+const query = "What is esg explain in detail";
 
 const retrieveVectorChunks = async (query: string) => {
   const embedding = (await createEmbedding([query]))?.[0];
@@ -17,15 +18,13 @@ const retrieveVectorChunks = async (query: string) => {
 
 const [vectorChunks, bm25Chunks] = await Promise.all([
   retrieveVectorChunks(query),
-  retrieveBM25(filePaths[0], query),
+  retrieveBM25(files.SURAJ, query),
 ]);
 
-console.log(bm25Chunks);
+const relevantChunks = rrf([vectorChunks, bm25Chunks], 3);
 
-process.exit(1);
-
-const context = buildContext(vectorChunks);
+const context = buildContext(relevantChunks);
 
 const res = await generateResponse(context, query);
 
-console.log(res);
+console.log(res?.parts![0]?.text);

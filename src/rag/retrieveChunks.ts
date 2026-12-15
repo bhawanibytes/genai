@@ -15,7 +15,7 @@ export type RetrievedPoint = Omit<QdrantPoint, "payload"> & {
 export async function retrieveChunks(
   embeddings: number[],
 ): Promise<RetrievedPoint[]> {
-  const result = await db.query("suraj", {
+  const result = await db.query("esg", {
     query: embeddings,
     with_payload: true,
     limit: 3,

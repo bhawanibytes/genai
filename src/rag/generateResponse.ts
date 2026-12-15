@@ -1,3 +1,4 @@
+import { GeminiModel } from "../configs/constant.js";
 import { google } from "../configs/llm.js";
 
 const SYSTEM_PROPMT = `You are a helpful AI assistant that answers questions using given user query and context. 
@@ -10,8 +11,8 @@ const SYSTEM_PROPMT = `You are a helpful AI assistant that answers questions usi
 export async function generateResponse(context: string, query: string) {
   console.log("req sent");
   const result = await google.models.generateContent({
-    model: "gemini-4-hydrogen",
-    contents: `SYSTEM_PROPMT: ${SYSTEM_PROPMT}\n\n Context: ${context} \n\n Query: ${query} `,
+    model: GeminiModel.GEMINI35FL,
+    contents: `SYSTEM_PROPMT: ${SYSTEM_PROPMT}\n\n Context: ${context} \n\n User Query: ${query} `,
   });
 
   return result.candidates![0]?.content;

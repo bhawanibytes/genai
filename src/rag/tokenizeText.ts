@@ -1,4 +1,4 @@
-import { removeStopwords, hin } from "stopword";
+import { removeStopwords, eng } from "stopword";
 
 const STOPWORDS_LIST = [
   "a",
@@ -68,7 +68,7 @@ export function tokenizeText(
     // skip token that are not words
     if (!isWordLike || segment.length < 2) continue;
     // remove stop words if applicable
-    if (deleteStopWords && removeStopwords([segment], hin).length === 0)
+    if (deleteStopWords && removeStopwords([segment], eng).length === 0)
       continue;
     // optional stemming
     const token = stemmer ? stemmer(segment) : segment;
