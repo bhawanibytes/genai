@@ -8,7 +8,7 @@ type Payload = ReturnType<typeof createPoints>[number]["payload"];
 type QdrantPoint = Awaited<ReturnType<typeof db.query>>["points"][number];
 
 // Replace its generic payload with your application payload
-type RetrievedPoint = Omit<QdrantPoint, "payload"> & {
+export type RetrievedPoint = Omit<QdrantPoint, "payload"> & {
   payload: Payload;
 };
 

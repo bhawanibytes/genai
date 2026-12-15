@@ -1,5 +1,5 @@
-import fs from "node:fs";
+import fs from "node:fs/promises";
 
 export function loadDocuments(filePath: string) {
-  return fs.readFileSync(filePath, "utf-8");
+  return fs.readFile(filePath, "utf-8");
 }

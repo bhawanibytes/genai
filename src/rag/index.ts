@@ -3,11 +3,9 @@ import { loadDocuments } from "./loadDocuments.js";
 import { createEmbedding } from "./createEmbeddings.js";
 import { createPoints } from "./createPoints.js";
 import { db } from "../configs/db.js";
-import { i } from "../configs/constant.js";
+import { filePaths, i } from "../configs/constant.js";
 
-const filePaths = ["./src/docs/suraj.txt"] as const;
-
-const content = loadDocuments(filePaths[0]);
+const content = await loadDocuments(filePaths[0]);
 
 const chunks = chunkDocument(content);
 
